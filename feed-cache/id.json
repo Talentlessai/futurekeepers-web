@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T12:55:37.569Z",
+  "generatedAt": "2026-11-29T13:17:09.921Z",
   "locale": "id",
   "counts": {
-    "ytLongForm": 15,
+    "ytLongForm": 1,
     "ytShorts": 15
   },
   "freshCounts": {
-    "ytLongForm": 15,
+    "ytLongForm": 1,
     "ytShorts": 15
   },
   "items": [
@@ -15,6 +15,18 @@
       "sourceLabel": "FutureKeepers Channel",
       "taxonomy": "signal",
       "format": "video",
+      "title": "Open kitchen itu sebenernya bukan soal dapur",
+      "link": "https://www.youtube.com/shorts/VT97wUXBex0",
+      "publishDate": "2026-11-29T01:09:26.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/VT97wUXBex0/hqdefault.jpg",
+      "description": "Open kitchen itu sebenernya bukan soal dapur. Follow FutureKeepers buat cerita energi bersih lainnya. Shine on ☀️",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytShorts",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
       "link": "https://www.youtube.com/shorts/-i_j_q3m77k",
       "publishDate": "2026-11-27T12:16:46.000Z",
@@ -23,10 +35,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
       "link": "https://www.youtube.com/shorts/ePFo8O2I60U",
       "publishDate": "2026-11-27T12:16:43.000Z",
@@ -35,10 +47,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
       "link": "https://www.youtube.com/shorts/XUVMnbt3EWg",
       "publishDate": "2026-11-27T12:16:36.000Z",
@@ -47,10 +59,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Sebelum beli mobil, kamu test drive dulu kan? Nah, panel surya juga bisa",
       "link": "https://www.youtube.com/shorts/HPbG7Wku7h0",
       "publishDate": "2026-11-27T10:14:44.000Z",
@@ -59,10 +71,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "AC",
       "link": "https://www.youtube.com/shorts/jjxPBZZElSg",
       "publishDate": "2026-11-27T01:07:41.000Z",
@@ -71,10 +83,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Satu kompleks mati lampu, tapi rumah Ilham Bachtiar, kreator dari Bandung, tetep nyala terang",
       "link": "https://www.youtube.com/shorts/yCKUK-4ckuU",
       "publishDate": "2026-11-26T12:16:48.000Z",
@@ -83,10 +95,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Satu kompleks mati lampu, tapi rumah Ilham Bachtiar, kreator dari Bandung, tetep nyala terang",
       "link": "https://www.youtube.com/shorts/V0Mpgmr8Czc",
       "publishDate": "2026-11-26T12:16:42.000Z",
@@ -95,10 +107,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Satu kompleks mati lampu, tapi rumah Ilham Bachtiar, kreator dari Bandung, tetep nyala terang",
       "link": "https://www.youtube.com/shorts/1V_Il0MjfDM",
       "publishDate": "2026-11-26T12:16:41.000Z",
@@ -107,10 +119,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Cara kita ngebangun selama ini masih pakai patokan yang mulai kadarluarsa",
       "link": "https://www.youtube.com/shorts/K5F6_wGIKKY",
       "publishDate": "2026-11-26T01:11:02.000Z",
@@ -119,10 +131,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Tanpa sadar, kamu itu akuntan listrik di rumah kamu sendiri",
       "link": "https://www.youtube.com/shorts/9mM9mahxFN4",
       "publishDate": "2026-11-25T01:11:13.000Z",
@@ -131,10 +143,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Sebelum beli mobil, kamu test drive dulu kan? Nah, panel surya juga bisa",
       "link": "https://www.youtube.com/shorts/vX4idUbFxUc",
       "publishDate": "2026-11-24T11:12:48.000Z",
@@ -143,10 +155,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Banjir setinggi betis, orang ngira mobil listrik nggak akan kuat",
       "link": "https://www.youtube.com/shorts/BEZp48dheuc",
       "publishDate": "2026-11-24T01:11:26.000Z",
@@ -155,10 +167,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Want solar panels without the install hassle? Follow for more clean energy stories",
       "link": "https://www.youtube.com/shorts/TMISARwk67g",
       "publishDate": "2026-11-23T11:18:50.000Z",
@@ -167,10 +179,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Berapa lembar panel surya yang cocok untuk rumah kamu? Dari tagihan listrik, kamu bisa tahu sendiri",
       "link": "https://www.youtube.com/shorts/lB2XZ9TfVIk",
       "publishDate": "2026-11-23T10:16:39.000Z",
@@ -179,10 +191,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytLongForm",
+      "source": "ytShorts",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
+      "taxonomy": "noise",
+      "format": "short",
       "title": "Satu telur, dua kompor",
       "link": "https://www.youtube.com/shorts/1m7VVKtN0Tc",
       "publishDate": "2026-11-23T01:11:02.000Z",
