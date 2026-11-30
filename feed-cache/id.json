@@ -1,15 +1,75 @@
 {
-  "generatedAt": "2026-11-29T13:17:09.921Z",
+  "generatedAt": "2026-11-30T15:17:55.609Z",
   "locale": "id",
   "counts": {
-    "ytLongForm": 1,
+    "ytLongForm": 15,
     "ytShorts": 15
   },
   "freshCounts": {
-    "ytLongForm": 1,
+    "ytLongForm": 15,
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis",
+      "link": "https://www.youtube.com/shorts/Zm-RmuQWhXw",
+      "publishDate": "2026-11-30T11:14:37.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/Zm-RmuQWhXw/hqdefault.jpg",
+      "description": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis. Isinya sama, pakainya juga rasanya sama aja. Dan bukan cuma kamu. Pertengahan tahun ini, keluhan kayak gini rame banget di medsos. Jadi PLN diam-dia",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis",
+      "link": "https://www.youtube.com/shorts/3yWBWapn1eo",
+      "publishDate": "2026-11-30T10:10:39.000Z",
+      "thumbnail": "https://i4.ytimg.com/vi/3yWBWapn1eo/hqdefault.jpg",
+      "description": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis. Isinya sama, pakainya juga rasanya sama aja. Dan bukan cuma kamu. Pertengahan tahun ini, keluhan kayak gini rame banget di medsos. Jadi PLN diam-dia",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis",
+      "link": "https://www.youtube.com/shorts/eiFJ-0HuL-k",
+      "publishDate": "2026-11-30T10:10:38.000Z",
+      "thumbnail": "https://i2.ytimg.com/vi/eiFJ-0HuL-k/hqdefault.jpg",
+      "description": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis. Isinya sama, pakainya juga rasanya sama aja. Dan bukan cuma kamu. Pertengahan tahun ini, keluhan kayak gini rame banget di medsos. Jadi PLN diam-dia",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis",
+      "link": "https://www.youtube.com/shorts/d5p6eX0qVKc",
+      "publishDate": "2026-11-30T10:10:37.000Z",
+      "thumbnail": "https://i1.ytimg.com/vi/d5p6eX0qVKc/hqdefault.jpg",
+      "description": "Token yang biasanya awet seminggu, sekarang tiga-empat hari udah habis. Isinya sama, pakainya juga rasanya sama aja. Dan bukan cuma kamu. Pertengahan tahun ini, keluhan kayak gini rame banget di medsos. Jadi PLN diam-dia",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Dua trik yang aku lakuin biar dapur apartemenku Pinterest-worthy, tapi tetap fungsional",
+      "link": "https://www.youtube.com/shorts/9KdbpSUxK8k",
+      "publishDate": "2026-11-30T01:09:47.000Z",
+      "thumbnail": "https://i2.ytimg.com/vi/9KdbpSUxK8k/hqdefault.jpg",
+      "description": "Dua trik yang aku lakuin biar dapur apartemenku Pinterest-worthy, tapi tetap fungsional. Follow buat cerita energi bersih lainnya. Shine on ☀️",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -23,10 +83,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
       "link": "https://www.youtube.com/shorts/-i_j_q3m77k",
       "publishDate": "2026-11-27T12:16:46.000Z",
@@ -35,10 +95,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
       "link": "https://www.youtube.com/shorts/ePFo8O2I60U",
       "publishDate": "2026-11-27T12:16:43.000Z",
@@ -47,10 +107,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
       "link": "https://www.youtube.com/shorts/XUVMnbt3EWg",
       "publishDate": "2026-11-27T12:16:36.000Z",
@@ -59,10 +119,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Sebelum beli mobil, kamu test drive dulu kan? Nah, panel surya juga bisa",
       "link": "https://www.youtube.com/shorts/HPbG7Wku7h0",
       "publishDate": "2026-11-27T10:14:44.000Z",
@@ -71,10 +131,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "AC",
       "link": "https://www.youtube.com/shorts/jjxPBZZElSg",
       "publishDate": "2026-11-27T01:07:41.000Z",
@@ -83,10 +143,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Satu kompleks mati lampu, tapi rumah Ilham Bachtiar, kreator dari Bandung, tetep nyala terang",
       "link": "https://www.youtube.com/shorts/yCKUK-4ckuU",
       "publishDate": "2026-11-26T12:16:48.000Z",
@@ -95,10 +155,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Satu kompleks mati lampu, tapi rumah Ilham Bachtiar, kreator dari Bandung, tetep nyala terang",
       "link": "https://www.youtube.com/shorts/V0Mpgmr8Czc",
       "publishDate": "2026-11-26T12:16:42.000Z",
@@ -107,10 +167,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Satu kompleks mati lampu, tapi rumah Ilham Bachtiar, kreator dari Bandung, tetep nyala terang",
       "link": "https://www.youtube.com/shorts/1V_Il0MjfDM",
       "publishDate": "2026-11-26T12:16:41.000Z",
@@ -119,87 +179,15 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Cara kita ngebangun selama ini masih pakai patokan yang mulai kadarluarsa",
       "link": "https://www.youtube.com/shorts/K5F6_wGIKKY",
       "publishDate": "2026-11-26T01:11:02.000Z",
       "thumbnail": "https://i4.ytimg.com/vi/K5F6_wGIKKY/hqdefault.jpg",
       "description": "Cara kita ngebangun selama ini masih pakai patokan yang mulai kadarluarsa. Follow FutureKeepers buat cerita energi bersih lainnya. Shine on ☀️",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytShorts",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
-      "title": "Tanpa sadar, kamu itu akuntan listrik di rumah kamu sendiri",
-      "link": "https://www.youtube.com/shorts/9mM9mahxFN4",
-      "publishDate": "2026-11-25T01:11:13.000Z",
-      "thumbnail": "https://i2.ytimg.com/vi/9mM9mahxFN4/hqdefault.jpg",
-      "description": "Tanpa sadar, kamu itu akuntan listrik di rumah kamu sendiri. Follow FutureKeepers buat cerita energi bersih lainnya. Shine on ☀️",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytShorts",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
-      "title": "Sebelum beli mobil, kamu test drive dulu kan? Nah, panel surya juga bisa",
-      "link": "https://www.youtube.com/shorts/vX4idUbFxUc",
-      "publishDate": "2026-11-24T11:12:48.000Z",
-      "thumbnail": "https://i3.ytimg.com/vi/vX4idUbFxUc/hqdefault.jpg",
-      "description": "Sebelum beli mobil, kamu test drive dulu kan? Nah, panel surya juga bisa. Follow buat cerita energi bersih lainnya. Shine on ☀️",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytShorts",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
-      "title": "Banjir setinggi betis, orang ngira mobil listrik nggak akan kuat",
-      "link": "https://www.youtube.com/shorts/BEZp48dheuc",
-      "publishDate": "2026-11-24T01:11:26.000Z",
-      "thumbnail": "https://i3.ytimg.com/vi/BEZp48dheuc/hqdefault.jpg",
-      "description": "Banjir setinggi betis, orang ngira mobil listrik nggak akan kuat. Ternyata kebalik. Follow buat cerita energi bersih lainnya. Shine on ☀️",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytShorts",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
-      "title": "Want solar panels without the install hassle? Follow for more clean energy stories",
-      "link": "https://www.youtube.com/shorts/TMISARwk67g",
-      "publishDate": "2026-11-23T11:18:50.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/TMISARwk67g/hqdefault.jpg",
-      "description": "Want solar panels without the install hassle? Follow for more clean energy stories. Shine on ☀️",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytShorts",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
-      "title": "Berapa lembar panel surya yang cocok untuk rumah kamu? Dari tagihan listrik, kamu bisa tahu sendiri",
-      "link": "https://www.youtube.com/shorts/lB2XZ9TfVIk",
-      "publishDate": "2026-11-23T10:16:39.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/lB2XZ9TfVIk/hqdefault.jpg",
-      "description": "Berapa lembar panel surya yang cocok untuk rumah kamu? Dari tagihan listrik, kamu bisa tahu sendiri. Kamu pun bisa memilih panel surya on-grid yang terhubung langsung ke jaringan listrik PLN, sehingga saat daya surya kur",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytShorts",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
-      "title": "Satu telur, dua kompor",
-      "link": "https://www.youtube.com/shorts/1m7VVKtN0Tc",
-      "publishDate": "2026-11-23T01:11:02.000Z",
-      "thumbnail": "https://i2.ytimg.com/vi/1m7VVKtN0Tc/hqdefault.jpg",
-      "description": "Satu telur, dua kompor. Yang satu sembilan menit, satunya sembilan belas. Follow FutureKeepers buat kabar energi bersih lainnya. Shine on ☀️",
       "author": "FutureKeepers Indonesian"
     }
   ]
