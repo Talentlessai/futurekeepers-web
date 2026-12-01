@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:17:55.609Z",
+  "generatedAt": "2026-12-01T22:32:33.592Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Semua orang bilang Vespa antik itu motor hobi",
+      "link": "https://www.youtube.com/shorts/I281XCVjepI",
+      "publishDate": "2026-12-01T01:10:27.000Z",
+      "thumbnail": "https://i2.ytimg.com/vi/I281XCVjepI/hqdefault.jpg",
+      "description": "Semua orang bilang Vespa antik itu motor hobi. Nggak ada yang bilang dia bisa jadi motor harian. Follow buat cerita energi bersih lainnya. Shine on ☀️",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -176,18 +188,6 @@
       "publishDate": "2026-11-26T12:16:41.000Z",
       "thumbnail": "https://i2.ytimg.com/vi/1V_Il0MjfDM/hqdefault.jpg",
       "description": "Satu kompleks mati lampu, tapi rumah Ilham Bachtiar, kreator dari Bandung, tetep nyala terang. Kok bisa? Ada panel surya di atap yang nyambung ke baterai. Dua-duanya pasang sendiri. Siang, pakai listrik dari panel dan is",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Cara kita ngebangun selama ini masih pakai patokan yang mulai kadarluarsa",
-      "link": "https://www.youtube.com/shorts/K5F6_wGIKKY",
-      "publishDate": "2026-11-26T01:11:02.000Z",
-      "thumbnail": "https://i4.ytimg.com/vi/K5F6_wGIKKY/hqdefault.jpg",
-      "description": "Cara kita ngebangun selama ini masih pakai patokan yang mulai kadarluarsa. Follow FutureKeepers buat cerita energi bersih lainnya. Shine on ☀️",
       "author": "FutureKeepers Indonesian"
     }
   ]
