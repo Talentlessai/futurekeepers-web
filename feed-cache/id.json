@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T13:15:37.705Z",
+  "generatedAt": "2026-12-06T13:22:37.255Z",
   "locale": "id",
   "counts": {
-    "ytLongForm": 1,
+    "ytLongForm": 15,
     "ytShorts": 15
   },
   "freshCounts": {
-    "ytLongForm": 1,
+    "ytLongForm": 15,
     "ytShorts": 15
   },
   "items": [
@@ -23,10 +23,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Kamu udah rajin hemat listrik, tapi tagihan tiap bulan kok segitu-segitu aja? Charger dicabut, lampu",
       "link": "https://www.youtube.com/shorts/3D1fmWFf3ew",
       "publishDate": "2026-12-05T03:18:42.000Z",
@@ -35,10 +35,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Kamu udah rajin hemat listrik, tapi tagihan tiap bulan kok segitu-segitu aja? Charger dicabut, lampu",
       "link": "https://www.youtube.com/shorts/eoKvgJm-UGw",
       "publishDate": "2026-12-05T03:18:42.000Z",
@@ -47,10 +47,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Kamu udah rajin hemat listrik, tapi tagihan tiap bulan kok segitu-segitu aja? Charger dicabut, lampu",
       "link": "https://www.youtube.com/shorts/hm10DTvHUc8",
       "publishDate": "2026-12-04T10:14:56.000Z",
@@ -59,10 +59,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Kamu udah rajin hemat listrik, tapi tagihan tiap bulan kok segitu-segitu aja? Charger dicabut, lampu",
       "link": "https://www.youtube.com/shorts/htgAFzPWRAE",
       "publishDate": "2026-12-04T10:14:49.000Z",
@@ -71,10 +71,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Kamu udah rajin hemat listrik, tapi tagihan tiap bulan kok segitu-segitu aja? Charger dicabut, lampu",
       "link": "https://www.youtube.com/shorts/KkhGuYeM4QU",
       "publishDate": "2026-12-04T10:14:46.000Z",
@@ -83,10 +83,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Tetap makan gorengan, cukup ganti cara gorengnya ☀️ Air fryer muterin udara panas di sekitar",
       "link": "https://www.youtube.com/shorts/0yaVLNCuERU",
       "publishDate": "2026-12-03T15:26:07.000Z",
@@ -95,10 +95,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Jam lari terbaik di Jakarta ditentuin angka, bukan alarm pagi ☀️ Udara pagi memang terasa sejuk,",
       "link": "https://www.youtube.com/shorts/nzCSdNMScmU",
       "publishDate": "2026-12-03T11:14:49.000Z",
@@ -107,10 +107,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Kuatnya matahari nggak bisa diukur dari rasa panasnya ☀️ Hari yang adem pun UV-nya tetap bisa",
       "link": "https://www.youtube.com/shorts/9xf7Cyj4g5A",
       "publishDate": "2026-12-03T11:14:44.000Z",
@@ -119,10 +119,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Jujur, awalnya gue kira ini gimmick doang",
       "link": "https://www.youtube.com/shorts/P3jXWTAjnOs",
       "publishDate": "2026-12-03T10:14:35.000Z",
@@ -131,10 +131,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Jujur, awalnya gue kira ini gimmick doang",
       "link": "https://www.youtube.com/shorts/vD0fmEJZLFQ",
       "publishDate": "2026-12-03T10:14:35.000Z",
@@ -143,10 +143,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Jujur, awalnya gue kira ini gimmick doang",
       "link": "https://www.youtube.com/shorts/QKQPw8BSSiE",
       "publishDate": "2026-12-03T10:14:33.000Z",
@@ -155,10 +155,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu",
       "link": "https://www.youtube.com/shorts/7Gk8RS5JnFM",
       "publishDate": "2026-12-02T10:14:33.000Z",
@@ -167,10 +167,10 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu",
       "link": "https://www.youtube.com/shorts/yEuKjKS2i9I",
       "publishDate": "2026-12-02T10:14:32.000Z",
@@ -179,27 +179,15 @@
       "author": "FutureKeepers Indonesian"
     },
     {
-      "source": "ytShorts",
+      "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
+      "taxonomy": "signal",
+      "format": "video",
       "title": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu",
       "link": "https://www.youtube.com/shorts/G0HHVZSi4m8",
       "publishDate": "2026-12-02T10:14:30.000Z",
       "thumbnail": "https://i4.ytimg.com/vi/G0HHVZSi4m8/hqdefault.jpg",
       "description": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu sampai airnya panas. Makanya, banyak yang biarin water heater nyala seharian, biar air hangatnya selalu siap. Padahal seharia",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytShorts",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "noise",
-      "format": "short",
-      "title": "Semua orang bilang Vespa antik itu motor hobi",
-      "link": "https://www.youtube.com/shorts/I281XCVjepI",
-      "publishDate": "2026-12-01T01:10:27.000Z",
-      "thumbnail": "https://i2.ytimg.com/vi/I281XCVjepI/hqdefault.jpg",
-      "description": "Semua orang bilang Vespa antik itu motor hobi. Nggak ada yang bilang dia bisa jadi motor harian. Follow buat cerita energi bersih lainnya. Shine on ☀️",
       "author": "FutureKeepers Indonesian"
     }
   ]
