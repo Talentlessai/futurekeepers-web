@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:22:37.255Z",
+  "generatedAt": "2026-12-07T15:08:40.685Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,42 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Ada tiga level buat mulai punya listrik sendiri",
+      "link": "https://www.youtube.com/shorts/3j54_DpZ0E0",
+      "publishDate": "2026-12-07T10:14:03.000Z",
+      "thumbnail": "https://i4.ytimg.com/vi/3j54_DpZ0E0/hqdefault.jpg",
+      "description": "Ada tiga level buat mulai punya listrik sendiri. ☀️ Level satu motor listrik yang dicas di rumah, level dua panel surya di atap, level tiga baterai yang nyimpen listrik siang buat dipakai malam. Kamu sekarang udah di lev",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Rumah yang tetap terang waktu mati lampu, rahasianya ada di atap",
+      "link": "https://www.youtube.com/shorts/NX7E20j_ua8",
+      "publishDate": "2026-12-07T10:13:50.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/NX7E20j_ua8/hqdefault.jpg",
+      "description": "Rumah yang tetap terang waktu mati lampu, rahasianya ada di atap. ☀️ Siang, sisa listrik panel surya masuk baterai, jadi pas PLN padam rumahnya otomatis pindah ke baterai. Rumahnya sama. Bedanya, yang satu bisa nabung ma",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Mobil listrik buatan anak Indonesia, dan atapnya ikut kerja",
+      "link": "https://www.youtube.com/shorts/lrqdHKod1Z0",
+      "publishDate": "2026-12-07T10:13:41.000Z",
+      "thumbnail": "https://i1.ytimg.com/vi/lrqdHKod1Z0/hqdefault.jpg",
+      "description": "Mobil listrik buatan anak Indonesia, dan atapnya ikut kerja. ☀️ MOLISA, buatan mahasiswa dan dosen Unissula Semarang, punya panel surya di atap yang nyambung langsung ke baterai, dan tetap bisa dicolok kayak mobil listri",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -152,42 +188,6 @@
       "publishDate": "2026-12-03T10:14:33.000Z",
       "thumbnail": "https://i2.ytimg.com/vi/QKQPw8BSSiE/hqdefault.jpg",
       "description": "Jujur, awalnya gue kira ini gimmick doang. Bayangin, jam tangan yang baterainya bisa ikut terisi setiap kali kena sinar matahari. Jadi nggak harus selalu cari colokan buat ngecas. Ternyata, di balik layarnya ada lapisan ",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu",
-      "link": "https://www.youtube.com/shorts/7Gk8RS5JnFM",
-      "publishDate": "2026-12-02T10:14:33.000Z",
-      "thumbnail": "https://i4.ytimg.com/vi/7Gk8RS5JnFM/hqdefault.jpg",
-      "description": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu sampai airnya panas. Makanya, banyak yang biarin water heater nyala seharian, biar air hangatnya selalu siap. Padahal seharia",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu",
-      "link": "https://www.youtube.com/shorts/yEuKjKS2i9I",
-      "publishDate": "2026-12-02T10:14:32.000Z",
-      "thumbnail": "https://i2.ytimg.com/vi/yEuKjKS2i9I/hqdefault.jpg",
-      "description": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu sampai airnya panas. Makanya, banyak yang biarin water heater nyala seharian, biar air hangatnya selalu siap. Padahal seharia",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu",
-      "link": "https://www.youtube.com/shorts/G0HHVZSi4m8",
-      "publishDate": "2026-12-02T10:14:30.000Z",
-      "thumbnail": "https://i4.ytimg.com/vi/G0HHVZSi4m8/hqdefault.jpg",
-      "description": "Pernah nggak, mau mandi air hangat tapi water heater-nya belum dinyalain? Akhirnya nunggu dulu sampai airnya panas. Makanya, banyak yang biarin water heater nyala seharian, biar air hangatnya selalu siap. Padahal seharia",
       "author": "FutureKeepers Indonesian"
     }
   ]
