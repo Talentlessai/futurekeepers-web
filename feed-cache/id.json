@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:26:34.631Z",
+  "generatedAt": "2026-12-09T17:52:31.631Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Tetap makan gorengan, cukup ganti cara gorengnya ☀️ Air fryer muterin udara panas di sekitar",
+      "link": "https://www.youtube.com/shorts/tgvGxYaL6VU",
+      "publishDate": "2026-12-09T10:19:33.000Z",
+      "thumbnail": "https://i1.ytimg.com/vi/tgvGxYaL6VU/hqdefault.jpg",
+      "description": "Tetap makan gorengan, cukup ganti cara gorengnya ☀️ Air fryer muterin udara panas di sekitar makanan, jadi minyaknya cukup semprot tipis aja. Di satu studi kentang goreng, lemaknya cuma sekitar seperlima dibanding deep f",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -175,18 +187,6 @@
       "link": "https://www.youtube.com/shorts/vD0fmEJZLFQ",
       "publishDate": "2026-12-03T10:14:35.000Z",
       "thumbnail": "https://i3.ytimg.com/vi/vD0fmEJZLFQ/hqdefault.jpg",
-      "description": "Jujur, awalnya gue kira ini gimmick doang. Bayangin, jam tangan yang baterainya bisa ikut terisi setiap kali kena sinar matahari. Jadi nggak harus selalu cari colokan buat ngecas. Ternyata, di balik layarnya ada lapisan ",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Jujur, awalnya gue kira ini gimmick doang",
-      "link": "https://www.youtube.com/shorts/QKQPw8BSSiE",
-      "publishDate": "2026-12-03T10:14:33.000Z",
-      "thumbnail": "https://i2.ytimg.com/vi/QKQPw8BSSiE/hqdefault.jpg",
       "description": "Jujur, awalnya gue kira ini gimmick doang. Bayangin, jam tangan yang baterainya bisa ikut terisi setiap kali kena sinar matahari. Jadi nggak harus selalu cari colokan buat ngecas. Ternyata, di balik layarnya ada lapisan ",
       "author": "FutureKeepers Indonesian"
     }
