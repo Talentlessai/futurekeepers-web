@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:52:27.815Z",
+  "generatedAt": "2026-12-10T19:35:16.115Z",
   "locales": {
     "en": {
       "itemCount": 65,
@@ -19,7 +19,7 @@
         "ebirchy": 20,
         "ccAsia": 10
       },
-      "bytes": 40133
+      "bytes": 40255
     },
     "id": {
       "itemCount": 15,
@@ -31,7 +31,7 @@
         "ytLongForm": 15,
         "ytShorts": 15
       },
-      "bytes": 9522
+      "bytes": 9600
     },
     "zh": {
       "itemCount": 30,
