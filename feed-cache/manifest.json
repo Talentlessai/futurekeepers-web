@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-10T19:35:16.115Z",
+  "generatedAt": "2026-12-11T20:47:02.829Z",
   "locales": {
     "en": {
-      "itemCount": 65,
+      "itemCount": 80,
       "counts": {
-        "ytLongForm": 15,
+        "ytLongForm": 1,
         "ytShorts": 15,
-        "fkSignal": 10,
-        "proElectrica": 10,
+        "fkSignal": 15,
+        "proElectrica": 20,
         "ebirchy": 20,
         "ccAsia": 10
       },
       "freshCounts": {
-        "ytLongForm": 15,
+        "ytLongForm": 1,
         "ytShorts": 15,
-        "fkSignal": 10,
-        "proElectrica": 10,
+        "fkSignal": 15,
+        "proElectrica": 20,
         "ebirchy": 20,
         "ccAsia": 10
       },
-      "bytes": 40255
+      "bytes": 49574
     },
     "id": {
       "itemCount": 15,
@@ -31,7 +31,7 @@
         "ytLongForm": 15,
         "ytShorts": 15
       },
-      "bytes": 9600
+      "bytes": 9562
     },
     "zh": {
       "itemCount": 30,
