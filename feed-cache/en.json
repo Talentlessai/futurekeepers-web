@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:00:11.548Z",
+  "generatedAt": "2026-12-14T20:44:36.800Z",
   "locale": "en",
   "counts": {
     "ytLongForm": 15,
@@ -18,6 +18,42 @@
     "ccAsia": 10
   },
   "items": [
+    {
+      "source": "proElectrica",
+      "sourceLabel": "ProElectrica",
+      "taxonomy": "voices",
+      "format": "newsletter",
+      "title": "Haseeb Saadat: The Market Builder Behind OpenSolar's Pakistan Push",
+      "link": "https://proelectrica.substack.com/p/haseeb-saadat-the-market-builder",
+      "publishDate": "2026-12-14T17:15:31.000Z",
+      "thumbnail": null,
+      "description": "Episode #4: At Bangkok Climate Action Week, Danny Kennedy and OpenSolar's Haseeb Saadat talk about Pakistan's people-powered solar boom and why batteries are next.",
+      "author": "Danny Kennedy"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "In Pakistan, a solar panel is now a wedding gift",
+      "link": "https://www.youtube.com/shorts/ReypTNMy5so",
+      "publishDate": "2026-12-14T12:17:55.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/ReypTNMy5so/hqdefault.jpg",
+      "description": "In Pakistan, a solar panel is now a wedding gift. ☀️ Faisal Shahzad, a newlywed in Punjab, says the panel under his bed ran the family’s air cooler all summer. With power bills that hurt, it’s a gift that chips away at t",
+      "author": "FutureKeepers"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Eleven Southeast Asian countries agreed to link their power grids ☀️ It starts with what already",
+      "link": "https://www.youtube.com/shorts/bHs_a-ytC_8",
+      "publishDate": "2026-12-14T11:14:03.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/bHs_a-ytC_8/hqdefault.jpg",
+      "description": "Eleven Southeast Asian countries agreed to link their power grids ☀️ It starts with what already works: wind from Laos, sent by cable into Vietnam. The plan is to do the same across the region. If your country could shar",
+      "author": "FutureKeepers"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -183,30 +219,6 @@
       "link": "https://www.youtube.com/shorts/HJU5vaR37J8",
       "publishDate": "2026-11-20T10:14:52.000Z",
       "thumbnail": "https://i1.ytimg.com/vi/HJU5vaR37J8/hqdefault.jpg",
-      "description": "You can earn money just for getting to work. Follow for more clean energy stories. Shine on ☀️",
-      "author": "FutureKeepers"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "In Bangkok, you can book a boat like you’d book an Uber",
-      "link": "https://www.youtube.com/shorts/MkA2mPCPPAU",
-      "publishDate": "2026-11-18T10:18:51.000Z",
-      "thumbnail": "https://i2.ytimg.com/vi/MkA2mPCPPAU/hqdefault.jpg",
-      "description": "In Bangkok, you can book a boat like you’d book an Uber. Follow for more clean energy stories. Shine on ☀️",
-      "author": "FutureKeepers"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "You can earn money just for getting to work",
-      "link": "https://www.youtube.com/shorts/fFAhBkL4BaA",
-      "publishDate": "2026-11-18T10:18:44.000Z",
-      "thumbnail": "https://i3.ytimg.com/vi/fFAhBkL4BaA/hqdefault.jpg",
       "description": "You can earn money just for getting to work. Follow for more clean energy stories. Shine on ☀️",
       "author": "FutureKeepers"
     },
@@ -448,18 +460,6 @@
       "publishDate": "2026-07-20T20:52:04.000Z",
       "thumbnail": "https://substackcdn.com/image/fetch/$s_!6mXW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F96dc047a-8175-45f3-8411-7b1f7ea16c68_1448x1086.png",
       "description": ":",
-      "author": "Danny Kennedy"
-    },
-    {
-      "source": "proElectrica",
-      "sourceLabel": "ProElectrica",
-      "taxonomy": "voices",
-      "format": "newsletter",
-      "title": "Code Not Concrete: Why Storage's Next Constraint Is Software, Not Steel",
-      "link": "https://proelectrica.substack.com/p/code-not-concrete-why-storages-next",
-      "publishDate": "2026-07-17T15:47:20.000Z",
-      "thumbnail": "https://substackcdn.com/image/fetch/$s_!t2bG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1f18ad20-513d-4acb-b949-9a1cee98195d_1080x1350.png",
-      "description": "Deep Dive: The Intelligence Layer of the Grid",
       "author": "Danny Kennedy"
     },
     {
