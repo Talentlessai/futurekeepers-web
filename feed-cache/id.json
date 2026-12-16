@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:44:40.333Z",
+  "generatedAt": "2026-12-16T00:17:42.129Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,42 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Rumah Ilham di Bandung tetap terang waktu sekompleks mati lampu ☀️ Panel surya di atap ngisi",
+      "link": "https://www.youtube.com/shorts/zP5kbyiQm7U",
+      "publishDate": "2026-12-15T10:18:16.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/zP5kbyiQm7U/hqdefault.jpg",
+      "description": "Rumah Ilham di Bandung tetap terang waktu sekompleks mati lampu ☀️ Panel surya di atap ngisi baterai siang hari, dan malamnya rumah jalan dari baterai itu. PLN tetap nyambung, cuma jadi cadangan kalau baterai lagi lemah.",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Sejak 2016, sebagian listrik Kalimantan Barat datang dari Sarawak lewat kabel ☀️ November kemarin,",
+      "link": "https://www.youtube.com/shorts/fd5axem9Mrg",
+      "publishDate": "2026-12-15T10:18:15.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/fd5axem9Mrg/hqdefault.jpg",
+      "description": "Sejak 2016, sebagian listrik Kalimantan Barat datang dari Sarawak lewat kabel ☀️ November kemarin, sebelas negara ASEAN sepakat bikin rencana bareng buat kabel antarnegara, biar listrik bisa dijual-beli lintas negara. Ma",
+      "author": "FutureKeepers Indonesian"
+    },
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Pilih gerbong KRL dari stasiun turun, bukan stasiun naik ☀️ Kayak Rizki dari Citayam: mau turun di",
+      "link": "https://www.youtube.com/shorts/rrY8_4F1m9s",
+      "publishDate": "2026-12-15T10:18:11.000Z",
+      "thumbnail": "https://i3.ytimg.com/vi/rrY8_4F1m9s/hqdefault.jpg",
+      "description": "Pilih gerbong KRL dari stasiun turun, bukan stasiun naik ☀️ Kayak Rizki dari Citayam: mau turun di Juanda, dia naik gerbong delapan yang lebih deket ke tangga. Sebelum turun ke peron, buka C-Access, aplikasi resmi KAI Co",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -152,42 +188,6 @@
       "publishDate": "2026-12-09T10:19:33.000Z",
       "thumbnail": "https://i1.ytimg.com/vi/tgvGxYaL6VU/hqdefault.jpg",
       "description": "Tetap makan gorengan, cukup ganti cara gorengnya ☀️ Air fryer muterin udara panas di sekitar makanan, jadi minyaknya cukup semprot tipis aja. Di satu studi kentang goreng, lemaknya cuma sekitar seperlima dibanding deep f",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Ada tiga level buat mulai punya listrik sendiri",
-      "link": "https://www.youtube.com/shorts/3j54_DpZ0E0",
-      "publishDate": "2026-12-07T10:14:03.000Z",
-      "thumbnail": "https://i4.ytimg.com/vi/3j54_DpZ0E0/hqdefault.jpg",
-      "description": "Ada tiga level buat mulai punya listrik sendiri. ☀️ Level satu motor listrik yang dicas di rumah, level dua panel surya di atap, level tiga baterai yang nyimpen listrik siang buat dipakai malam. Kamu sekarang udah di lev",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Rumah yang tetap terang waktu mati lampu, rahasianya ada di atap",
-      "link": "https://www.youtube.com/shorts/NX7E20j_ua8",
-      "publishDate": "2026-12-07T10:13:50.000Z",
-      "thumbnail": "https://i3.ytimg.com/vi/NX7E20j_ua8/hqdefault.jpg",
-      "description": "Rumah yang tetap terang waktu mati lampu, rahasianya ada di atap. ☀️ Siang, sisa listrik panel surya masuk baterai, jadi pas PLN padam rumahnya otomatis pindah ke baterai. Rumahnya sama. Bedanya, yang satu bisa nabung ma",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Mobil listrik buatan anak Indonesia, dan atapnya ikut kerja",
-      "link": "https://www.youtube.com/shorts/lrqdHKod1Z0",
-      "publishDate": "2026-12-07T10:13:41.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/lrqdHKod1Z0/hqdefault.jpg",
-      "description": "Mobil listrik buatan anak Indonesia, dan atapnya ikut kerja. ☀️ MOLISA, buatan mahasiswa dan dosen Unissula Semarang, punya panel surya di atap yang nyambung langsung ke baterai, dan tetap bisa dicolok kayak mobil listri",
       "author": "FutureKeepers Indonesian"
     }
   ]
