@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:55:20.421Z",
+  "generatedAt": "2026-12-18T10:29:41.145Z",
   "locale": "en",
   "counts": {
     "ytLongForm": 15,
@@ -18,6 +18,18 @@
     "ccAsia": 10
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "In Pakistan, solar went from big project to everyday shop purchase",
+      "link": "https://www.youtube.com/shorts/3s50VPl5k4Q",
+      "publishDate": "2026-12-18T10:16:07.000Z",
+      "thumbnail": "https://i4.ytimg.com/vi/3s50VPl5k4Q/hqdefault.jpg",
+      "description": "In Pakistan, solar went from big project to everyday shop purchase. ☀️ A few panels, picked up locally, put up by the neighborhood electrician. In just two years, those small setups added as much solar capacity as every ",
+      "author": "FutureKeepers"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -196,18 +208,6 @@
       "publishDate": "2026-12-02T10:14:56.000Z",
       "thumbnail": "https://i1.ytimg.com/vi/DzoZdNwbDlM/hqdefault.jpg",
       "description": "Want solar panels, but your roof can’t take the weight? Follow for more clean energy stories. Shine on ☀️",
-      "author": "FutureKeepers"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Use a scooter for quick errands? Follow for more clean energy stories",
-      "link": "https://www.youtube.com/shorts/Lnw800AikLw",
-      "publishDate": "2026-11-30T10:10:56.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/Lnw800AikLw/hqdefault.jpg",
-      "description": "Use a scooter for quick errands? Follow for more clean energy stories. Shine on ☀️",
       "author": "FutureKeepers"
     },
     {

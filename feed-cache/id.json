@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:55:23.798Z",
+  "generatedAt": "2026-12-18T10:29:45.572Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Mobil listrik buatan anak Indonesia, dan atapnya ikut kerja",
+      "link": "https://www.youtube.com/shorts/4TzHNszMjLM",
+      "publishDate": "2026-12-18T10:15:57.000Z",
+      "thumbnail": "https://i1.ytimg.com/vi/4TzHNszMjLM/hqdefault.jpg",
+      "description": "Mobil listrik buatan anak Indonesia, dan atapnya ikut kerja. ☀️ MOLISA, buatan mahasiswa dan dosen Unissula Semarang, punya panel surya di atap yang nyambung langsung ke baterai, dan tetap bisa dicolok kayak mobil listri",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -175,18 +187,6 @@
       "link": "https://www.youtube.com/shorts/w4fzuO2LmvI",
       "publishDate": "2026-12-10T10:12:36.000Z",
       "thumbnail": "https://i4.ytimg.com/vi/w4fzuO2LmvI/hqdefault.jpg",
-      "description": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta. Ini dua hack biar nyampe kantor masih segar. Pertama, sebelum turun ke peron, buka C-Access dulu. Itu aplikasi resmi KAI Commuter, ",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
-      "link": "https://www.youtube.com/shorts/pJ1vpT8JQvY",
-      "publishDate": "2026-12-10T10:12:35.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/pJ1vpT8JQvY/hqdefault.jpg",
       "description": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta. Ini dua hack biar nyampe kantor masih segar. Pertama, sebelum turun ke peron, buka C-Access dulu. Itu aplikasi resmi KAI Commuter, ",
       "author": "FutureKeepers Indonesian"
     }
