@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:04:00.807Z",
+  "generatedAt": "2026-12-21T11:43:54.089Z",
   "locale": "en",
   "counts": {
     "ytLongForm": 15,
@@ -18,6 +18,18 @@
     "ccAsia": 10
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Britain’s best half hour of solar this year came in April",
+      "link": "https://www.youtube.com/shorts/aT5hv3HBsmA",
+      "publishDate": "2026-12-21T10:20:35.000Z",
+      "thumbnail": "https://i2.ytimg.com/vi/aT5hv3HBsmA/hqdefault.jpg",
+      "description": "Britain’s best half hour of solar this year came in April. ☀️ Solar panels run on light, and heat slows them down a little. If you live somewhere hot, leave a gap under your panels and check the temperature coefficient w",
+      "author": "FutureKeepers"
+    },
     {
       "source": "proElectrica",
       "sourceLabel": "ProElectrica",
@@ -208,18 +220,6 @@
       "publishDate": "2026-12-10T11:13:44.000Z",
       "thumbnail": "https://i3.ytimg.com/vi/f-bIwVRKKQE/hqdefault.jpg",
       "description": "Last winter, Delhi told restaurants to stop burning coal in their tandoors. ☀️ The ovens stayed. They just switched to gas or electricity, and tandoori chicken stayed on the menu. Switching to gas is expected to cut the ",
-      "author": "FutureKeepers"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Want solar panels, but your roof can’t take the weight? Follow for more clean energy stories",
-      "link": "https://www.youtube.com/shorts/DzoZdNwbDlM",
-      "publishDate": "2026-12-02T10:14:56.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/DzoZdNwbDlM/hqdefault.jpg",
-      "description": "Want solar panels, but your roof can’t take the weight? Follow for more clean energy stories. Shine on ☀️",
       "author": "FutureKeepers"
     },
     {
