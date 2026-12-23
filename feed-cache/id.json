@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:28:41.016Z",
+  "generatedAt": "2026-12-23T11:25:22.880Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Kuatnya matahari nggak bisa diukur dari rasa panasnya ☀️ Hari yang adem pun UV-nya tetap bisa",
+      "link": "https://www.youtube.com/shorts/XOdImPXTa8g",
+      "publishDate": "2026-12-23T10:22:13.000Z",
+      "thumbnail": "https://i1.ytimg.com/vi/XOdImPXTa8g/hqdefault.jpg",
+      "description": "Kuatnya matahari nggak bisa diukur dari rasa panasnya ☀️ Hari yang adem pun UV-nya tetap bisa tinggi, jadi sunscreen tetap di-reapply tiap dua jam. Panel surya juga jalan dari cahaya, bukan panas, dan sekitar jam sepuluh",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -176,18 +188,6 @@
       "publishDate": "2026-12-11T10:13:46.000Z",
       "thumbnail": "https://i4.ytimg.com/vi/CLIpQgbLDms/hqdefault.jpg",
       "description": "Mandi air hangat tanpa nunggu heater panas dulu ☀️ Kirim ke teman yang water heater-nya nyala dari pagi sampai malam. Solar water heater manasin air pakai matahari, terus disimpen di tangki. Pas mau mandi, udah siap. Man",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta",
-      "link": "https://www.youtube.com/shorts/_jTsoRQ3qbQ",
-      "publishDate": "2026-12-10T10:12:40.000Z",
-      "thumbnail": "https://i4.ytimg.com/vi/_jTsoRQ3qbQ/hqdefault.jpg",
-      "description": "Naik KRL ke kantor tiap pagi? Belum nyampe kantor, tenaga udah habis buat ngejar kereta. Ini dua hack biar nyampe kantor masih segar. Pertama, sebelum turun ke peron, buka C-Access dulu. Itu aplikasi resmi KAI Commuter, ",
       "author": "FutureKeepers Indonesian"
     }
   ]

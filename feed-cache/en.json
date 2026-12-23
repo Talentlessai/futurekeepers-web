@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:28:37.582Z",
+  "generatedAt": "2026-12-23T11:25:19.533Z",
   "locale": "en",
   "counts": {
     "ytLongForm": 15,
@@ -18,6 +18,30 @@
     "ccAsia": 10
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Your rooftop power makes a few stops before it reaches the fridge",
+      "link": "https://www.youtube.com/shorts/TpthmMiByrE",
+      "publishDate": "2026-12-23T10:22:29.000Z",
+      "thumbnail": "https://i1.ytimg.com/vi/TpthmMiByrE/hqdefault.jpg",
+      "description": "Your rooftop power makes a few stops before it reaches the fridge. ☀️ The inverter, a box on the wall, turns one-way panel power into the back-and-forth kind your home uses. Around noon, the extra often flows through a t",
+      "author": "FutureKeepers"
+    },
+    {
+      "source": "proElectrica",
+      "sourceLabel": "ProElectrica",
+      "taxonomy": "voices",
+      "format": "newsletter",
+      "title": "David Ramirez: Helping 4,000 Filipino Installers Bring Solar Home",
+      "link": "https://proelectrica.substack.com/p/david-ramirez-helping-4000-filipino",
+      "publishDate": "2026-12-21T15:02:20.000Z",
+      "thumbnail": null,
+      "description": "Episode #5: At Bangkok Climate Action Week, Danny Kennedy and OpenSolar's David Ramirez talk about the Philippines' energy emergency and its fast-growing battery boom.",
+      "author": "Danny Kennedy"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -211,18 +235,6 @@
       "author": "FutureKeepers"
     },
     {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Last winter, Delhi told restaurants to stop burning coal in their tandoors",
-      "link": "https://www.youtube.com/shorts/f-bIwVRKKQE",
-      "publishDate": "2026-12-10T11:13:44.000Z",
-      "thumbnail": "https://i3.ytimg.com/vi/f-bIwVRKKQE/hqdefault.jpg",
-      "description": "Last winter, Delhi told restaurants to stop burning coal in their tandoors. ☀️ The ovens stayed. They just switched to gas or electricity, and tandoori chicken stayed on the menu. Switching to gas is expected to cut the ",
-      "author": "FutureKeepers"
-    },
-    {
       "source": "proElectrica",
       "sourceLabel": "ProElectrica",
       "taxonomy": "voices",
@@ -304,18 +316,6 @@
       "publishDate": "2026-09-28T19:49:10.000Z",
       "thumbnail": "https://substackcdn.com/image/fetch/%24s_!s3x8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91db5b3f-25da-4347-91d9-d30689965615_1382x980.png",
       "description": "Note from the Field: How Australia’s solar and battery boom is pushing gas out and power prices down",
-      "author": "Danny Kennedy"
-    },
-    {
-      "source": "proElectrica",
-      "sourceLabel": "ProElectrica",
-      "taxonomy": "voices",
-      "format": "newsletter",
-      "title": "Chindia Is on a Roll!",
-      "link": "https://proelectrica.substack.com/p/chindia-is-on-a-roll",
-      "publishDate": "2026-09-25T16:03:13.000Z",
-      "thumbnail": "https://substackcdn.com/image/fetch/%24s_!vT_Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e48e319-f8ef-40bc-ac0b-77862db8154c_2048x1320.png",
-      "description": "Data Drop: India Flattens, China Crosses Over",
       "author": "Danny Kennedy"
     },
     {
