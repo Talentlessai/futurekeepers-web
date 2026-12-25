@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:25:30.805Z",
+  "generatedAt": "2026-12-25T11:29:02.701Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Rumah Ilham di Bandung tetap terang waktu sekompleks mati lampu ☀️ Panel surya di atap ngisi",
+      "link": "https://www.youtube.com/shorts/PL8rtS8F0zQ",
+      "publishDate": "2026-12-25T10:11:41.000Z",
+      "thumbnail": "https://i1.ytimg.com/vi/PL8rtS8F0zQ/hqdefault.jpg",
+      "description": "Rumah Ilham di Bandung tetap terang waktu sekompleks mati lampu ☀️ Panel surya di atap ngisi baterai siang hari, dan malamnya rumah jalan dari baterai itu. PLN tetap nyambung, cuma jadi cadangan kalau baterai lagi lemah.",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -176,18 +188,6 @@
       "publishDate": "2026-12-11T10:14:27.000Z",
       "thumbnail": "https://i1.ytimg.com/vi/TB1e7FkHI8M/hqdefault.jpg",
       "description": "Rajin cabut charger, tapi tagihan nggak banyak berubah ☀️ Kirim ke teman yang paling rajin matiin lampu di rumah. Satu charger mungkin cuma sekitar Rp300 sebulan. Dispenser dengan pemanas bisa sekitar Rp48 ribu. Smart pl",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Mandi air hangat tanpa nunggu heater panas dulu ☀️ Kirim ke teman yang water heater-nya nyala dari",
-      "link": "https://www.youtube.com/shorts/CLIpQgbLDms",
-      "publishDate": "2026-12-11T10:13:46.000Z",
-      "thumbnail": "https://i4.ytimg.com/vi/CLIpQgbLDms/hqdefault.jpg",
-      "description": "Mandi air hangat tanpa nunggu heater panas dulu ☀️ Kirim ke teman yang water heater-nya nyala dari pagi sampai malam. Solar water heater manasin air pakai matahari, terus disimpen di tangki. Pas mau mandi, udah siap. Man",
       "author": "FutureKeepers Indonesian"
     }
   ]
