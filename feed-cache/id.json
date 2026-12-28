@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:06:47.916Z",
+  "generatedAt": "2026-12-28T12:59:10.809Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Harga listrik nggak naik, yang naik itu pemakaiannya ☀️ Menurut BMKG, Oktober kemarin jadi Oktober",
+      "link": "https://www.youtube.com/shorts/3jg8fjU9NNw",
+      "publishDate": "2026-12-28T10:11:40.000Z",
+      "thumbnail": "https://i4.ytimg.com/vi/3jg8fjU9NNw/hqdefault.jpg",
+      "description": "Harga listrik nggak naik, yang naik itu pemakaiannya ☀️ Menurut BMKG, Oktober kemarin jadi Oktober dengan suhu paling jauh di atas normal, jadi AC dan kipas kerja lebih lama. Jam paling terik juga jam panel surya paling ",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -176,18 +188,6 @@
       "publishDate": "2026-12-11T10:15:23.000Z",
       "thumbnail": "https://i1.ytimg.com/vi/pyl1VcUseMM/hqdefault.jpg",
       "description": "Ada tiga level buat mulai punya listrik sendiri. ☀️ Level satu motor listrik yang dicas di rumah, level dua panel surya di atap, level tiga baterai yang nyimpen listrik siang buat dipakai malam. Kamu sekarang udah di lev",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Rajin cabut charger, tapi tagihan nggak banyak berubah ☀️ Kirim ke teman yang paling rajin matiin",
-      "link": "https://www.youtube.com/shorts/TB1e7FkHI8M",
-      "publishDate": "2026-12-11T10:14:27.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/TB1e7FkHI8M/hqdefault.jpg",
-      "description": "Rajin cabut charger, tapi tagihan nggak banyak berubah ☀️ Kirim ke teman yang paling rajin matiin lampu di rumah. Satu charger mungkin cuma sekitar Rp300 sebulan. Dispenser dengan pemanas bisa sekitar Rp48 ribu. Smart pl",
       "author": "FutureKeepers Indonesian"
     }
   ]
