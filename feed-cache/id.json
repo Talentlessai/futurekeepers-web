@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:25:16.573Z",
+  "generatedAt": "2026-12-30T11:48:52.576Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Pilih gerbong KRL dari stasiun turun, bukan stasiun naik ☀️ Kayak Rizki dari Citayam: mau turun di",
+      "link": "https://www.youtube.com/shorts/YAiRwCAh0G4",
+      "publishDate": "2026-12-30T10:18:20.000Z",
+      "thumbnail": "https://i2.ytimg.com/vi/YAiRwCAh0G4/hqdefault.jpg",
+      "description": "Pilih gerbong KRL dari stasiun turun, bukan stasiun naik ☀️ Kayak Rizki dari Citayam: mau turun di Juanda, dia naik gerbong delapan yang lebih deket ke tangga. Sebelum turun ke peron, buka C-Access, aplikasi resmi KAI Co",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -176,18 +188,6 @@
       "publishDate": "2026-12-11T11:13:45.000Z",
       "thumbnail": "https://i2.ytimg.com/vi/ee9E_IdG9oI/hqdefault.jpg",
       "description": "Jam tangan buat lari yang baterainya ikut diisi matahari ☀️ Kirim ke teman yang hobi hiking atau camping. Lapisan sel surya transparan di balik layarnya ngubah cahaya matahari jadi energi, jadi baterainya ikut terisi. Bu",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Ada tiga level buat mulai punya listrik sendiri",
-      "link": "https://www.youtube.com/shorts/pyl1VcUseMM",
-      "publishDate": "2026-12-11T10:15:23.000Z",
-      "thumbnail": "https://i1.ytimg.com/vi/pyl1VcUseMM/hqdefault.jpg",
-      "description": "Ada tiga level buat mulai punya listrik sendiri. ☀️ Level satu motor listrik yang dicas di rumah, level dua panel surya di atap, level tiga baterai yang nyimpen listrik siang buat dipakai malam. Kamu sekarang udah di lev",
       "author": "FutureKeepers Indonesian"
     }
   ]
