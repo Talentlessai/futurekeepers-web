@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:14:03.105Z",
+  "generatedAt": "2027-01-01T12:44:23.498Z",
   "locale": "id",
   "counts": {
     "ytLongForm": 15,
@@ -10,6 +10,18 @@
     "ytShorts": 15
   },
   "items": [
+    {
+      "source": "ytLongForm",
+      "sourceLabel": "FutureKeepers Channel",
+      "taxonomy": "signal",
+      "format": "video",
+      "title": "Air hangat buat mandi bisa disiapin matahari ☀️ Solar water heater manasin air pakai matahari, lalu",
+      "link": "https://www.youtube.com/shorts/_BzSvBxseiQ",
+      "publishDate": "2027-01-01T10:10:55.000Z",
+      "thumbnail": "https://i4.ytimg.com/vi/_BzSvBxseiQ/hqdefault.jpg",
+      "description": "Air hangat buat mandi bisa disiapin matahari ☀️ Solar water heater manasin air pakai matahari, lalu nyimpen panasnya di tangki kayak termos. Kalau mendung berhari-hari, backup listrik ikut bantu. Kamu lebih sering mandi ",
+      "author": "FutureKeepers Indonesian"
+    },
     {
       "source": "ytLongForm",
       "sourceLabel": "FutureKeepers Channel",
@@ -176,18 +188,6 @@
       "publishDate": "2026-12-14T10:15:14.000Z",
       "thumbnail": "https://i4.ytimg.com/vi/SxxJlb3hqEI/hqdefault.jpg",
       "description": "Ada tiga cara pasang panel surya di rumah ☀️ On-grid nyambung ke PLN, off-grid lepas dari PLN, dan hybrid gabungan panel, baterai, dan PLN. Pas PLN padam, yang nentuin rumah kamu tetap nyala bukan label sistemnya, tapi a",
-      "author": "FutureKeepers Indonesian"
-    },
-    {
-      "source": "ytLongForm",
-      "sourceLabel": "FutureKeepers Channel",
-      "taxonomy": "signal",
-      "format": "video",
-      "title": "Jam tangan buat lari yang baterainya ikut diisi matahari ☀️ Kirim ke teman yang hobi hiking atau",
-      "link": "https://www.youtube.com/shorts/ee9E_IdG9oI",
-      "publishDate": "2026-12-11T11:13:45.000Z",
-      "thumbnail": "https://i2.ytimg.com/vi/ee9E_IdG9oI/hqdefault.jpg",
-      "description": "Jam tangan buat lari yang baterainya ikut diisi matahari ☀️ Kirim ke teman yang hobi hiking atau camping. Lapisan sel surya transparan di balik layarnya ngubah cahaya matahari jadi energi, jadi baterainya ikut terisi. Bu",
       "author": "FutureKeepers Indonesian"
     }
   ]

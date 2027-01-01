@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:13:59.695Z",
+  "generatedAt": "2027-01-01T12:44:20.184Z",
   "locale": "en",
   "counts": {
     "ytLongForm": 15,
@@ -12,11 +12,14 @@
   "freshCounts": {
     "ytLongForm": 15,
     "ytShorts": 15,
-    "fkSignal": 10,
+    "fkSignal": 0,
     "proElectrica": 10,
     "ebirchy": 20,
     "ccAsia": 10
   },
+  "rescuedSources": [
+    "fkSignal"
+  ],
   "items": [
     {
       "source": "ytLongForm",
